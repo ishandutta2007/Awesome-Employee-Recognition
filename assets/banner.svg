@@ -1,0 +1,77 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#1E1B4B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)" />
+
+  <!-- Subtle Grid Pattern -->
+  <g opacity="0.08" stroke="#94A3B8" stroke-width="1">
+    <path d="M0 80 H1200 M0 160 H1200 M0 240 H1200" />
+    <path d="M200 0 V320 M400 0 V320 M600 0 V320 M800 0 V320 M1000 0 V320" />
+  </g>
+
+  <!-- Animated Glowing Orbs (Background) -->
+  <circle cx="220" cy="90" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;260;220" dur="8s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="90;120;90" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="230" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;940;980" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="230;200;230" dur="10s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Dynamic Floating Stars / Kudos Particles (kept in outer edges) -->
+  <g fill="#FBBF24" opacity="0.75">
+    <circle cx="110" cy="70" r="3">
+      <animate attributeName="cy" values="70;55;70" dur="4s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.4;0.9;0.4" dur="4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1090" cy="85" r="3.5">
+      <animate attributeName="cy" values="85;65;85" dur="5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.3;0.85;0.3" dur="5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="150" cy="250" r="2.5">
+      <animate attributeName="cy" values="250;235;250" dur="4.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1050" cy="245" r="3">
+      <animate attributeName="cy" values="245;230;245" dur="3.8s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Animated Accent Pulse Line -->
+  <rect x="250" y="218" width="700" height="2" rx="1" fill="url(#accentLine)">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="3s" repeatCount="indefinite" />
+  </rect>
+
+  <!-- Foreground Title & Subtitle (Always on top, never occluded) -->
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="138" font-size="44" font-weight="800" fill="#F8FAFC" letter-spacing="-0.5">
+      Awesome Employee Recognition
+    </text>
+    <text x="600" y="184" font-size="20" font-weight="500" fill="#CBD5E1">
+      Curated SaaS Platforms &amp; Open-Source Projects for Peer Kudos, Rewards &amp; Culture
+    </text>
+    <text x="600" y="256" font-size="14" font-weight="600" fill="#94A3B8" letter-spacing="1.2">
+      PEER-TO-PEER KUDOS  •  MICRO-BONUSES  •  SLACK &amp; TEAMS BOTS  •  OPEN-SOURCE HRIS
+    </text>
+  </g>
+</svg>
