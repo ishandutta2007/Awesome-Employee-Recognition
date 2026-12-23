@@ -43,65 +43,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Paylocity Employee Recognition (Impressions)](https://paylocity.com)**  
-
-  Peer-to-peer recognition and social collaboration feature built into Paylocity's HR suite allowing employees to send company-value badges, celebrate milestones, and share public kudos feeds.
-
-
-
-- **[Bonusly](https://bonus.ly)**  
-
-  Popular peer-to-peer recognition and micro-bonus SaaS giving employees monthly point allowances to reward colleagues publicly in Slack/Teams and redeem points for gift cards or charity donations.
-
-
-
-- **[Nectar](https://nectarhr.com)**  
-
-  Employee recognition and rewards platform tying peer shout-outs directly to core company values with automated anniversary/birthday rewards, Amazon/gift card catalogs, and HRIS sync.
-
-
-
-- **[Awardco](https://awardco.com)**  
-
-  Enterprise employee recognition and global rewards platform partnering with Amazon Business to offer zero-markup merchandise, gift cards, and automated service award programs.
-
-
-
-- **[WorkTango (formerly Kazoo)](https://worktango.com)**  
-
-  Employee experience platform uniting peer recognition, point-based rewards, pulse surveys, and OKR/goal alignment in a single workplace engagement portal.
-
-
-
-- **[Workhuman](https://workhuman.com)**  
-
-  Enterprise social recognition and continuous performance management suite engineered for global workforces with multi-currency reward redemption and inclusion analytics.
-
-
-
-- **[Motivosity](https://motivosity.com)**  
-
-  People-first employee recognition and culture platform combining peer-to-peer micro-bonuses, digital "ThanksMatters" Visa cards, manager 1-on-1 tools, and company social feeds.
-
-
-
-- **[Guusto](https://guusto.com)**  
-
-  Simple, flexible employee recognition and digital gift card platform enabling managers and peers to send instant merchant gift cards and track recognition equity across frontline and desk staff.
-
-
-
-- **[Fond](https://fond.co)**  
-
-  Global employee rewards and corporate perks platform offering peer recognition points, service awards, and exclusive employee discounts.
-
-
-
-- **[Kudos](https://kudos.com)**  
-
-  Employee engagement, recognition, and culture software emphasizing meaningful peer-to-peer feedback, custom core-value badges, and People Analytics dashboards.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Paylocity Employee Recognition (Impressions)](https://paylocity.com)** | Peer-to-peer recognition and social collaboration feature built into Paylocity's HR suite allowing employees to send company-value badges, celebrate milestones, and share public kudos feeds. | Starts at ~$22–$32+ PEPM (quote-based; plus base monthly admin & implementation fees) | No free tier or self-serve free trial; sales-guided demo only |
+| **[Bonusly](https://bonus.ly)** | Popular peer-to-peer recognition and micro-bonus SaaS giving employees monthly point allowances to reward colleagues publicly in Slack/Teams and redeem points for gift cards or charity donations. | Starts at $3/user/month (Team plan, or $30/user/year billed annually; reward budgets funded separately) | No free-forever tier; 30-day free trial with full platform features |
+| **[Nectar](https://nectarhr.com)** | Employee recognition and rewards platform tying peer shout-outs directly to core company values with automated anniversary/birthday rewards, Amazon/gift card catalogs, and HRIS sync. | Starts at ~$2.00–$4.00/active user/month (annual contract floor ~$4,000–$5,000/year) | No free-forever tier; sales-provisioned demo/pilot trial upon request |
+| **[Awardco](https://awardco.com)** | Enterprise employee recognition and global rewards platform partnering with Amazon Business to offer zero-markup merchandise, gift cards, and automated service award programs. | Starts at ~$3,000/year for small teams (<100 employees; PEPY license + separate reward budget) | No free tier or self-serve free trial; live sales demo only |
+| **[WorkTango (formerly Kazoo)](https://worktango.com)** | Employee experience platform uniting peer recognition, point-based rewards, pulse surveys, and OKR/goal alignment in a single workplace engagement portal. | Quote-based (12-month minimum annual contract; modular pricing by headcount) | No free tier or free trial; sales-guided demo only |
+| **[Workhuman](https://workhuman.com)** | Enterprise social recognition and continuous performance management suite engineered for global workforces with multi-currency reward redemption and inclusion analytics. | Enterprise quote-based (programs typically benchmarked at ~1% of total payroll) | No free tier or self-serve free trial; sales consultation and demo only |
+| **[Motivosity](https://motivosity.com)** | People-first employee recognition and culture platform combining peer-to-peer micro-bonuses, digital "ThanksMatters" Visa cards, manager 1-on-1 tools, and company social feeds. | Starts at ~$1–$4+/user/month ($3,000/year minimum spend; reward funds separate) | No free tier or self-serve free trial; custom proof-of-concept trial via sales demo |
+| **[Guusto](https://guusto.com)** | Simple, flexible employee recognition and digital gift card platform enabling managers and peers to send instant merchant gift cards and track recognition equity across frontline and desk staff. | Starts at $150/month (Lite flat rate: 1 sender + up to 250 members) or ~$4.80/user/month (Essential) | No free-forever tier; demo-backed free trial available via sales |
+| **[Fond](https://fond.co)** | Global employee rewards and corporate perks platform offering peer recognition points, service awards, and exclusive employee discounts. | Quote-based annual contracts (typically starting ~$19,000–$27,000/year depending on scale) | No free tier or self-serve free trial; customized product demo only |
+| **[Kudos](https://kudos.com)** | Employee engagement, recognition, and culture software emphasizing meaningful peer-to-peer feedback, custom core-value badges, and People Analytics dashboards. | Starts at ~$3+/user/month (quote-based with enterprise setup minimums) | No free tier or free trial; scheduled sales demo only |
 
 
 
