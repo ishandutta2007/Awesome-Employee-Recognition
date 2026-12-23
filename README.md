@@ -7,6 +7,7 @@
   <a href="https://github.com/ishandutta2007/Awesome-Employee-Recognition/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Recognition?style=flat-square&color=gold" alt="GitHub Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Employee-Recognition/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <img src="https://img.shields.io/badge/Updated-December%202026-blue?style=flat-square" alt="Last Updated" />
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 # 🏆 Awesome Employee Recognition
@@ -160,3 +161,16 @@ The global **Employee Recognition Software** market is estimated at **$1.13 bill
 - **[Habitica (Open-Source Gamification Engine)](https://github.com)** — Open-source gamified task and reward system demonstrating team quests, virtual rewards, and peer accountability mechanics.
 
 - **[Grafana](https://github.com)** — Open-source dashboarding suite used on office TVs and internal portals to display live `#kudos` feeds and milestone celebrations.
+
+## Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Employee-Recognition&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Employee-Recognition&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for checking out **Awesome Employee Recognition**! If you found this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** and contribute your favorite recognition tools or open-source projects
+- 📢 **Share** it with your People Ops, HR tech, or engineering communities
+- ☕ **Buy me a coffee / Sponsor** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing curation and maintenance!
