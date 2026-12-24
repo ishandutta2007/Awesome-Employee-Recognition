@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Employee-Recognition/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Recognition?style=flat-square&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employee-Recognition/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Recognition?style=flat-square&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Employee-Recognition/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
   <img src="https://img.shields.io/badge/Updated-December%202026-blue?style=flat-square" alt="Last Updated" />
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
@@ -53,49 +53,49 @@ The global **Employee Recognition Software** market is estimated at **$1.13 bill
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Discourse (with Badges & Gamification Plugins)](https://github.com/discourse/discourse)** [![GitHub stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
+- **[Discourse (with Badges & Gamification Plugins)](https://github.com/discourse/discourse)** [![GitHub_Stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
   Modern open-source community and internal company discussion platform featuring a rich custom Badge system, peer "Like" leaderboards, and public celebration categories.
 
-- **[Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)** [![GitHub stars](https://img.shields.io/github/stars/RocketChat/Rocket.Chat?style=social&color=white)](https://github.com/RocketChat/Rocket.Chat/stargazers)  
+- **[Rocket.Chat](https://github.com/RocketChat/Rocket.Chat)** [![GitHub_Stars](https://img.shields.io/github/stars/RocketChat/Rocket.Chat?style=social&color=white)](https://github.com/RocketChat/Rocket.Chat/stargazers)  
   Open-source team communications hub supporting custom chat apps, recognition bots, emoji reactions, and company-wide announcement channels with full data sovereignty.
 
-- **[Mattermost (with Kudos & Playbook Workflows)](https://github.com/mattermost/mattermost)** [![GitHub stars](https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white)](https://github.com/mattermost/mattermost/stargazers)  
+- **[Mattermost (with Kudos & Playbook Workflows)](https://github.com/mattermost/mattermost)** [![GitHub_Stars](https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white)](https://github.com/mattermost/mattermost/stargazers)  
   High-security, self-hosted open-source workplace messaging platform extensible with custom slash commands, webhooks, and dedicated `#kudos` appreciation channels.
 
-- **[Zulip](https://github.com/zulip/zulip)** [![GitHub stars](https://img.shields.io/github/stars/zulip/zulip?style=social&color=white)](https://github.com/zulip/zulip/stargazers)  
+- **[Zulip](https://github.com/zulip/zulip)** [![GitHub_Stars](https://img.shields.io/github/stars/zulip/zulip?style=social&color=white)](https://github.com/zulip/zulip/stargazers)  
   Open-source team chat platform featuring topic-based threading and incoming webhook/bot APIs ideal for organized `#celebrations` and peer-recognition streams.
 
-- **[Frappe HRMS (ERPNext Employee Lifecycle)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HRMS (ERPNext Employee Lifecycle)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Comprehensive open-source HR and Payroll suite tracking employee tenure, automated work anniversaries, performance appraisals, bonus payouts, and internal company feeds.
 
-- **[HumHub](https://github.com/humhub/humhub)** [![GitHub stars](https://img.shields.io/github/stars/humhub/humhub?style=social&color=white)](https://github.com/humhub/humhub/stargazers)  
+- **[HumHub](https://github.com/humhub/humhub)** [![GitHub_Stars](https://img.shields.io/github/stars/humhub/humhub?style=social&color=white)](https://github.com/humhub/humhub/stargazers)  
   Flexible, open-source social intranet and workplace community platform built with PHP/Yii featuring public activity streams, custom appreciation spaces, badges, and peer shout-out feeds.
 
-- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
+- **[Formance Ledger](https://github.com/formancehq/ledger)** [![GitHub_Stars](https://img.shields.io/github/stars/formancehq/ledger?style=social&color=white)](https://github.com/formancehq/ledger/stargazers)  
   Programmable open-source double-entry ledger engine written in Go capable of powering internal recognition point economies, manager spot-bonus budgets, and audit logs.
 
-- **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Modern open-source Human Resource Management software built on Python/Django featuring employee profiles, performance reviews, announcements, and organizational milestone tracking.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Widely deployed open-source HR information system providing employee directory profiles, company news feeds, performance feedback, and anniversary records.
 
-- **[Open Badges / Badgr (`concentricsky/badgr-server`)](https://github.com/concentricsky/badgr-server)** [![GitHub stars](https://img.shields.io/github/stars/concentricsky/badgr-server?style=social&color=white)](https://github.com/concentricsky/badgr-server/stargazers)  
+- **[Open Badges / Badgr (`concentricsky/badgr-server`)](https://github.com/concentricsky/badgr-server)** [![GitHub_Stars](https://img.shields.io/github/stars/concentricsky/badgr-server?style=social&color=white)](https://github.com/concentricsky/badgr-server/stargazers)  
   Open-source implementation of the IMS Global Open Badges standard for issuing, verifying, and displaying cryptographically verifiable digital recognition and skill badges.
 
-- **[Blnk](https://github.com/blnkfinance/blnk)** [![GitHub stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
+- **[Blnk](https://github.com/blnkfinance/blnk)** [![GitHub_Stars](https://img.shields.io/github/stars/blnkfinance/blnk?style=social&color=white)](https://github.com/blnkfinance/blnk/stargazers)  
   Open-source financial and points ledger backend written in Go ideal for building custom peer-to-peer recognition point allowances, monthly budget resets, and reward redemptions.
 
-- **[Open Kudos (`Pagepro/open-kudos`)](https://github.com/Pagepro/open-kudos)** [![GitHub stars](https://img.shields.io/github/stars/Pagepro/open-kudos?style=social&color=white)](https://github.com/Pagepro/open-kudos/stargazers)  
+- **[Open Kudos (`Pagepro/open-kudos`)](https://github.com/Pagepro/open-kudos)** [![GitHub_Stars](https://img.shields.io/github/stars/Pagepro/open-kudos?style=social&color=white)](https://github.com/Pagepro/open-kudos/stargazers)  
   Open-source Slack employee recognition bot built with Node.js, TypeScript, and MongoDB supporting `/kudos` commands, point balances, leaderboards, and custom prize redemptions.
 
-- **[Slack Bot Kudos (`davelush/slack-bot-kudos`)](https://github.com/davelush/slack-bot-kudos)** [![GitHub stars](https://img.shields.io/github/stars/davelush/slack-bot-kudos?style=social&color=white)](https://github.com/davelush/slack-bot-kudos/stargazers)  
+- **[Slack Bot Kudos (`davelush/slack-bot-kudos`)](https://github.com/davelush/slack-bot-kudos)** [![GitHub_Stars](https://img.shields.io/github/stars/davelush/slack-bot-kudos?style=social&color=white)](https://github.com/davelush/slack-bot-kudos/stargazers)  
   Lightweight Python/Flask Slack bot for regular peer-to-peer feedback using native Slack interactive elements and modals.
 
-- **[KudosBot (`nikhilgurnani/kudosbot`)](https://github.com/nikhilgurnani/kudosbot)** [![GitHub stars](https://img.shields.io/github/stars/nikhilgurnani/kudosbot?style=social&color=white)](https://github.com/nikhilgurnani/kudosbot/stargazers)  
+- **[KudosBot (`nikhilgurnani/kudosbot`)](https://github.com/nikhilgurnani/kudosbot)** [![GitHub_Stars](https://img.shields.io/github/stars/nikhilgurnani/kudosbot?style=social&color=white)](https://github.com/nikhilgurnani/kudosbot/stargazers)  
   Straightforward Python Slack app that uses `/kudos` modals to capture peer appreciation and broadcast it to designated public channels.
 
-- **[HighFive Employee Recognition App (`binduprakash/HighFive-Employee-Recognition-App`)](https://github.com/binduprakash/HighFive-Employee-Recognition-App)** [![GitHub stars](https://img.shields.io/github/stars/binduprakash/HighFive-Employee-Recognition-App?style=social&color=white)](https://github.com/binduprakash/HighFive-Employee-Recognition-App/stargazers)  
+- **[HighFive Employee Recognition App (`binduprakash/HighFive-Employee-Recognition-App`)](https://github.com/binduprakash/HighFive-Employee-Recognition-App)** [![GitHub_Stars](https://img.shields.io/github/stars/binduprakash/HighFive-Employee-Recognition-App?style=social&color=white)](https://github.com/binduprakash/HighFive-Employee-Recognition-App/stargazers)  
   Full-stack React and Ruby on Rails web application with Slack API integration for peer-to-peer recognition, manager approvals, and point redemption catalogs.
 
 
@@ -174,3 +174,12 @@ Thank you for checking out **Awesome Employee Recognition**! If you found this c
 - 🍴 **Fork** and contribute your favorite recognition tools or open-source projects
 - 📢 **Share** it with your People Ops, HR tech, or engineering communities
 - ☕ **Buy me a coffee / Sponsor** on [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing curation and maintenance!
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Employee-Recognition&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Employee-Recognition_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Employee-Recognition_growth.svg">
+  </picture>
+</a>
